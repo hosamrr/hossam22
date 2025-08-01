@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Typing App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="typing-container">
+      <div id="text-display" contenteditable="true" spellcheck="false"></div>
+    </div>
+
+    <!-- Settings Panel -->
+    <div id="settings-panel" class="hidden">
+      <div class="settings-content">
+        <h2>Settings</h2>
+
+        <div class="setting-group">
+          <label for="font-size">Font Size: <span id="font-size-value">64px</span></label>
+          <input type="range" id="font-size" min="12" max="200" value="64" />
+        </div>
+
+        <div class="setting-group">
+          <label for="font-family">Font Family:</label>
+          <select id="font-family">
+            <option value="Arial, sans-serif">Arial</option>
+            <option value="'Courier New', monospace">Courier New</option>
+            <option value="'Times New Roman', serif">Times New Roman</option>
+            <option value="Helvetica, sans-serif">Helvetica</option>
+            <option value="Georgia, serif">Georgia</option>
+            <option value="Verdana, sans-serif">Verdana</option>
+            <option value="'Trebuchet MS', sans-serif">Trebuchet MS</option>
+            <option value="'Comic Sans MS', cursive">Comic Sans MS</option>
+          </select>
+        </div>
+
+        <div class="setting-group">
+          <label for="text-color">Text Color:</label>
+          <input type="color" id="text-color" value="#ffffff" />
+        </div>
+
+        <div class="setting-group">
+          <label for="background-color">Background Color:</label>
+          <input type="color" id="background-color" value="#000000" />
+        </div>
+
+        <div class="setting-group">
+          <label><input type="checkbox" id="typing-sound" checked /> Enable Typing Sound</label>
+        </div>
+
+        <div class="setting-group">
+          <label><input type="checkbox" id="rtl-mode" /> Right-to-Left Mode</label>
+        </div>
+
+        <div class="setting-group">
+          <label>Custom Fonts:</label>
+          <button id="upload-font">Upload Font File</button>
+          <div id="custom-fonts"></div>
+        </div>
+
+        <div class="setting-actions">
+          <button id="clear-btn">Clear Text</button>
+          <button id="reset-settings">Reset Settings</button>
+          <button id="close-settings">Close</button>
+          <button id="exit-btn">Exit</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
